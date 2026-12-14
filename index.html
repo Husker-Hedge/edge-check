@@ -204,7 +204,7 @@
     <div class="table-wrap"><table id="table"></table></div>
   </section>
 
-  <footer>Edge Check · no uploads, no accounts, no tracking · <a href="https://github.com/Husker-Hedge/edge-check">source on GitHub</a></footer>
+  <footer>Edge Check v1.0 · no uploads, no accounts, no cookies · visits are counted anonymously by <a href="https://www.goatcounter.com">GoatCounter</a>, never your trades · <a href="https://x.com/HuskerHedge">Feedback: DM @HuskerHedge on X</a> · <a href="https://github.com/Husker-Hedge/edge-check">source on GitHub</a> · <a href="https://github.com/Husker-Hedge/edge-check/blob/main/CHANGELOG.md">changelog</a></footer>
 </main>
 
 <script>
@@ -948,7 +948,7 @@ slippage is added on to the commission making my round trip cost $2.00 per contr
     ctx.beginPath(); ctx.arc(ex, ey, 8, 0, Math.PI * 2); ctx.fillStyle = CARD.accent; ctx.fill();
 
     // 6. the small line naming the tool, painted last
-    paintText(ctx, 'Made with Edge Check · husker-hedge.github.io/edge-check', M, 1012, 26, 400, CARD.muted, W);
+    paintText(ctx, 'Made with Edge Check · edge.huskerhedge.com', M, 1012, 26, 400, CARD.muted, W);
 
     c.setAttribute('aria-label', `Stats card. ${title}. ${sub}. Total R ${fR(s.total)}. Win rate ${(100 * s.winRate).toFixed(1)}%. Profit factor ${pf}.`);
   }
@@ -976,5 +976,7 @@ slippage is added on to the commission making my round trip cost $2.00 per contr
   });
 })();
 </script>
+<!-- Visit counter: one image request to GoatCounter per page view. No script, no cookies, and it never sees the trades. -->
+<img src="https://huskerhedge.goatcounter.com/count?p=/" alt="" width="1" height="1" style="position:absolute; left:-9999px">
 </body>
 </html>
